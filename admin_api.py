@@ -34,7 +34,7 @@ def verify_admin(request: Request):
 async def index():
     return Response(content="ERROR 403: Internal Admin API - Unauthorized Access", status_code=403)
 
-@app.get("/dev/healthz")
+@app.get("health")
 async def health_check():
     try:
         raise Exception("CRITICAL: Failed to connect to internal Redis cluster.")
