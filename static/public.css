@@ -1,0 +1,53 @@
+body { 
+    background-color: #0d0d0d; 
+    color: #d1d1d1;
+} 
+
+.card { 
+    background-color: #141414; 
+    border: 1px solid #8c181c;
+}
+
+.card-header.bg-arasaka {
+    background-color: #b81d24 !important;
+    color: #ffffff !important;
+}
+
+.text-muted { 
+    color: #7a7a7a !important; 
+}
+
+.form-control {
+    background-color: #050505 !important;
+    color: #e0e0e0 !important;
+    border: 1px solid #8c181c !important;
+}
+
+.form-control:focus {
+    border-color: #b81d24 !important;
+    box-shadow: 0 0 5px rgba(184, 29, 36, 0.4) !important;
+    background-color: #050505 !important;
+    color: #e0e0e0 !important;
+}
+
+.btn-arasaka {
+    background-color: #b81d24 !important;
+    color: #ffffff !important;
+    border: none !important;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.btn-arasaka:hover {
+    background-color: #cf232a !important;
+    box-shadow: 0 0 8px rgba(207, 35, 42, 0.4) !important;
+}
+
+pre { 
+    border: 1px solid #8c181c !important; 
+    background-color: #050505 !important;
+    color: #ff4d4d !important;
+}
+
+h5 {
+    color: #b81d24;
+}

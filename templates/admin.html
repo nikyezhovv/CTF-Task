@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Arasaka NetOps — Панель конфигурации</title>
+    <link rel="stylesheet" href="/static/admin.css">
+</head>
+<body>
+    <h1>[ ДОСТУП ОГРАНИЧЕН ] Arasaka NetOps — Компилятор конфигураций Jinja2</h1>
+    <p class="warning-text">Внимание: Любые несанкционированные действия в данной подсети фиксируются контрразведкой Arasaka.</p>
+    
+    <form method="post">
+        <label>Введите код шаблона для развертывания в подсети:</label><br><br>
+        <input type="text" name="template" placeholder="Например: {{ 7 * 7 }}" required>
+        <input type="submit" value="ЗАПУСТИТЬ СБОРКУ">
+    </form>
+    
+    {% if template_result %}
+    <div class="output">
+        <strong>[ СИСТЕМНЫЙ ТЕРМИНАЛ ]: Скомпилированные данные</strong><br><br>
+        {{ template_result | safe }}
+    </div>
+    {% endif %}
+</body>
+</html>
